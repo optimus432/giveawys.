@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Win $500 USDT or a PS5 | Official Giveaway</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #001f3f, #000);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: rgba(255,255,255,0.08);
+      border-radius: 25px;
+      box-shadow: 0 8px 35px rgba(0,0,0,0.5);
+      padding: 35px 30px;
+      max-width: 420px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      font-size: 1.8em;
+      color: #00ffcc;
+      margin-bottom: 5px;
+    }
+    h2 {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      opacity: 0.85;
+    }
+    img {
+      width: 120px;
+      border-radius: 15px;
+      margin: 10px auto;
+      display: block;
+    }
+    .timer {
+      font-size: 1.3em;
+      margin: 15px 0;
+      color: #ffdd00;
+      font-weight: 600;
+    }
+    .winner-box {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px;
+      font-size: 0.9em;
+      margin-bottom: 15px;
+      text-align: left;
+      height: 80px;
+      overflow: hidden;
+      position: relative;
+    }
+    .winner {
+      margin: 3px 0;
+      opacity: 0.9;
+      animation: slideUp 1s ease;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .cta-btn {
+      background: linear-gradient(45deg, #00ffcc, #0077ff);
+      border: none;
+      padding: 15px 25px;
+      border-radius: 12px;
+      color: white;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+      font-weight: 600;
+    }
+    .cta-btn:hover {
+      background: linear-gradient(45deg, #00cc99, #0055cc);
+      transform: scale(1.05);
+    }
+    .footer {
+      margin-top: 15px;
+      font-size: 0.85em;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎁 Win $500 in USDT or a PS5!</h1>
+    <h2>Confirm your entry before the timer runs out ⏰</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/PlayStation_5_and_DualSense.jpg" alt="PS5 Giveaway" />
+    <div class="timer" id="countdown">05:00</div>
+
+    <div class="winner-box" id="winners">
+      <div class="winner">• @cryptoAce won $50 USDT 🎉</div>
+      <div class="winner">• @gamerX claimed a PS5 🕹️</div>
+      <div class="winner">• @nftqueen won $25 USDT 💰</div>
+    </div>
+
+    <button class="cta-btn" onclick="startOffer()">✅ Claim Your Reward</button>
+    <div class="footer">Powered by OGAds | Limited Entries Available</div>
+  </div>
+
+  <script>
+    // Countdown timer (5 minutes)
+    let time = 5 * 60;
+    const countdown = document.getElementById('countdown');
+    setInterval(() => {
+      const minutes = Math.floor(time / 60);
+      const seconds = time % 60;
+      countdown.textContent =
+        `${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+      if (time > 0) time--;
+    }, 1000);
+
+    // Rotating recent winners
+    const winners = [
+      '@cryptoAce won $50 USDT 🎉',
+      '@gamerX claimed a PS5 🕹️',
+      '@nftqueen won $25 USDT 💰',
+      '@hodlhero won $100 USDT 💵',
+      '@play4ever got a PS5 🏆',
+      '@ethgirl won $30 USDT 💸',
+      '@techbro claimed a PS5 🎮'
+    ];
+    const winnerBox = document.getElementById('winners');
+    let i = 0;
+    setInterval(() => {
+      const newDiv = document.createElement('div');
+      newDiv.className = 'winner';
+      newDiv.textContent = `• ${winners[i % winners.length]}`;
+      winnerBox.appendChild(newDiv);
+      if (winnerBox.children.length > 4) winnerBox.removeChild(winnerBox.firstElementChild);
+      i++;
+    }, 3000);
+
+    // OGAds redirect
+    function startOffer() {
+      // 🔗 Replace this with your OGAds Locker link
+      window.location.href = https://lockedapp.org/sl/65dnm
+    }
+  </script>
+</body>
+</html>
